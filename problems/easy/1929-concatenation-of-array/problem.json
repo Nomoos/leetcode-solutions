@@ -1,0 +1,31 @@
+{
+  "id": 1929,
+  "slug": "concatenation-of-array",
+  "title": "Concatenation of Array",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Simulation"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-01-19T19:11:02Z",
+      "runtime": "155 ms",
+      "memory": "48 MB",
+      "runtimeBeats": "2.38%",
+      "memoryBeats": "99.54%"
+    },
+    {
+      "language": "python3",
+      "file": "python/accepted.py",
+      "submittedAt": "2023-07-17T15:49:34Z",
+      "runtime": "88 ms",
+      "memory": "16.7 MB",
+      "runtimeBeats": "0.78%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

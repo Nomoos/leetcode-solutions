@@ -1,0 +1,21 @@
+{
+  "id": 9,
+  "slug": "palindrome-number",
+  "title": "Palindrome Number",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Math"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-01-21T16:10:20Z",
+      "runtime": "2 ms",
+      "memory": "33.9 MB",
+      "runtimeBeats": "76.03%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 1480,
+  "slug": "running-sum-of-1d-array",
+  "title": "Running Sum of 1d Array",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-02-19T16:19:06Z",
+      "runtime": "0 ms",
+      "memory": "47.2 MB",
+      "runtimeBeats": "100.00%",
+      "memoryBeats": "19.05%"
+    }
+  ]
+}

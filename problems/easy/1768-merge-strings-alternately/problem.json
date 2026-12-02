@@ -1,0 +1,22 @@
+{
+  "id": 1768,
+  "slug": "merge-strings-alternately",
+  "title": "Merge Strings Alternately",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-05-05T16:48:04Z",
+      "runtime": "60 ms",
+      "memory": "40.6 MB",
+      "runtimeBeats": "91.00%",
+      "memoryBeats": "17.09%"
+    }
+  ]
+}

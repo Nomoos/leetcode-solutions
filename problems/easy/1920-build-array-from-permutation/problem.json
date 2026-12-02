@@ -1,0 +1,31 @@
+{
+  "id": 1920,
+  "slug": "build-array-from-permutation",
+  "title": "Build Array from Permutation",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Simulation"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-01-19T19:12:41Z",
+      "runtime": "155 ms",
+      "memory": "49.8 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    },
+    {
+      "language": "python3",
+      "file": "python/accepted.py",
+      "submittedAt": "2023-02-06T17:57:00Z",
+      "runtime": "125 ms",
+      "memory": "14 MB",
+      "runtimeBeats": "6.23%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

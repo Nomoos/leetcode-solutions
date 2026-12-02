@@ -1,0 +1,39 @@
+{
+  "id": 2235,
+  "slug": "add-two-integers",
+  "title": "Add Two Integers",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Math"
+  ],
+  "accepted": [
+    {
+      "language": "c",
+      "file": "c/accepted.c",
+      "submittedAt": "2023-02-02T19:52:36Z",
+      "runtime": "0 ms",
+      "memory": "5.7 MB",
+      "runtimeBeats": "100.00%",
+      "memoryBeats": "100.00%"
+    },
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-14T22:36:38Z",
+      "runtime": "29 ms",
+      "memory": "26.7 MB",
+      "runtimeBeats": "0.47%",
+      "memoryBeats": "100.00%"
+    },
+    {
+      "language": "python3",
+      "file": "python/accepted.py",
+      "submittedAt": "2022-12-14T22:38:54Z",
+      "runtime": "38 ms",
+      "memory": "13.7 MB",
+      "runtimeBeats": "0.66%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

@@ -16,22 +16,23 @@ Each problem is one lesson:
 2. **Idea:** the concept of the unit and how it applies to this problem.
 3. **First solution:** the straightforward approach, and why it is too slow or too complicated.
 4. **Better solution:** the solution in this repository, with its time and space complexity.
-5. **Tests:** the examples from the statement plus edge cases.
+5. **Tests:** my own examples plus edge cases.
 6. **Practice next:** one or two problems from the unit's "Practice next" list.
+
+The full lesson is part of the course at [akademie.hittl.cz](https://akademie.hittl.cz/), for course
+participants (sign-in required). This repository keeps my solution and its tests.
 
 ## Editing the courses
 
 Units are defined in [courses.json](courses.json): a title, a one-line summary, the solved problems
 in teaching order, and problems to practise next. A unit without solved problems is a planned one.
-After a change, run `dotnet run tools/LeetCodeSync.cs -- build` from the repository root to
+After a change, run `dotnet run --project tools/LeetCodeSync -- build` from the repository root to
 regenerate the course pages and the index.
 
-Notes for a lesson (the idea, complexity, common mistakes) go into the problem's `README.md`, below
-the generated block; the build keeps them.
+The address of the course pages is `academy` in the same file.
 
 ## Roadmap
 
-- [ ] Notes for every problem: the idea and the complexity.
-- [ ] Runnable tests: an xUnit project for C#, pytest for Python.
+- [ ] Tests for every problem (`dotnet run --project tools/LeetCodeSync -- verify`).
 - [ ] Solutions for the planned C# units: stacks and queues, binary search, sorting and heaps, backtracking.
 - [ ] Python solutions for the remaining units, ported from the C# course.

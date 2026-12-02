@@ -1,0 +1,32 @@
+{
+  "id": 1,
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Hash Table"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-30T14:36:16Z",
+      "runtime": "198 ms",
+      "memory": "44.1 MB",
+      "runtimeBeats": "5.10%",
+      "memoryBeats": "100.00%"
+    }
+  ],
+  "approaches": [
+    {
+      "key": "all-pairs",
+      "time": "O(n²)",
+      "space": "O(1)",
+      "files": [
+        "csharp/accepted.cs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 383,
+  "slug": "ransom-note",
+  "title": "Ransom Note",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T11:09:12Z",
+      "runtime": "116 ms",
+      "memory": "43.5 MB",
+      "runtimeBeats": "5.14%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

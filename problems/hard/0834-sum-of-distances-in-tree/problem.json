@@ -1,0 +1,25 @@
+{
+  "id": 834,
+  "slug": "sum-of-distances-in-tree",
+  "title": "Sum of Distances in Tree",
+  "difficulty": "Hard",
+  "paidOnly": false,
+  "topics": [
+    "Dynamic Programming",
+    "Tree",
+    "Depth-First Search",
+    "Graph Theory",
+    "DP on Trees"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-22T14:29:27Z",
+      "runtime": "363 ms",
+      "memory": "60.5 MB",
+      "runtimeBeats": "7.69%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

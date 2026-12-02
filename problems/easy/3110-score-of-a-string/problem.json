@@ -1,0 +1,21 @@
+{
+  "id": 3110,
+  "slug": "score-of-a-string",
+  "title": "Score of a String",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "String"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-01-27T17:12:18Z",
+      "runtime": "0 ms",
+      "memory": "40 MB",
+      "runtimeBeats": "100.00%",
+      "memoryBeats": "39.39%"
+    }
+  ]
+}

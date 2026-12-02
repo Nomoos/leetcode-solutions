@@ -1,0 +1,22 @@
+{
+  "id": 746,
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-03-02T20:03:22Z",
+      "runtime": "96 ms",
+      "memory": "39.7 MB",
+      "runtimeBeats": "5.18%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

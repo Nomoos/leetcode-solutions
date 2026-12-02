@@ -1,0 +1,24 @@
+{
+  "id": 1971,
+  "slug": "find-if-path-exists-in-graph",
+  "title": "Find if Path Exists in Graph",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T18:42:58Z",
+      "runtime": "1119 ms",
+      "memory": "87.4 MB",
+      "runtimeBeats": "5.45%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

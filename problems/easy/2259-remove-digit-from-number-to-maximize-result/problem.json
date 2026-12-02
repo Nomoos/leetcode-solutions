@@ -1,0 +1,23 @@
+{
+  "id": 2259,
+  "slug": "remove-digit-from-number-to-maximize-result",
+  "title": "Remove Digit From Number to Maximize Result",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "String",
+    "Greedy",
+    "Enumeration"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T22:03:52Z",
+      "runtime": "148 ms",
+      "memory": "38.8 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 724,
+  "slug": "find-pivot-index",
+  "title": "Find Pivot Index",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T20:48:30Z",
+      "runtime": "124 ms",
+      "memory": "39.8 MB",
+      "runtimeBeats": "6.40%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

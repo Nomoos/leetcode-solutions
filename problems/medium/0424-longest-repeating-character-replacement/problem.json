@@ -1,0 +1,33 @@
+{
+  "id": 424,
+  "slug": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement",
+  "difficulty": "Medium",
+  "paidOnly": false,
+  "topics": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-02-03T17:28:42Z",
+      "runtime": "13 ms",
+      "memory": "43.5 MB",
+      "runtimeBeats": "55.01%",
+      "memoryBeats": "58.13%"
+    }
+  ],
+  "approaches": [
+    {
+      "key": "sliding-window",
+      "time": "O(n)",
+      "space": "O(1)",
+      "files": [
+        "csharp/accepted.cs"
+      ]
+    }
+  ]
+}

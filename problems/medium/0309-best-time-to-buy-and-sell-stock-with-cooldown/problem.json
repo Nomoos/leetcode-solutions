@@ -1,0 +1,22 @@
+{
+  "id": 309,
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "title": "Best Time to Buy and Sell Stock with Cooldown",
+  "difficulty": "Medium",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-05-20T15:09:18Z",
+      "runtime": "0 ms",
+      "memory": "42.1 MB",
+      "runtimeBeats": "100.00%",
+      "memoryBeats": "27.19%"
+    }
+  ]
+}

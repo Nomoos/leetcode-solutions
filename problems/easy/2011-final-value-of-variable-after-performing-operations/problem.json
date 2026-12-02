@@ -1,0 +1,23 @@
+{
+  "id": 2011,
+  "slug": "final-value-of-variable-after-performing-operations",
+  "title": "Final Value of Variable After Performing Operations",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "String",
+    "Simulation"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-02-02T20:01:57Z",
+      "runtime": "84 ms",
+      "memory": "39.9 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

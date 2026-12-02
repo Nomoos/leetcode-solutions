@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers",
+  "difficulty": "Medium",
+  "paidOnly": false,
+  "topics": [
+    "Linked List",
+    "Math",
+    "Recursion"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-02-19T20:47:11Z",
+      "runtime": "0 ms",
+      "memory": "53.6 MB",
+      "runtimeBeats": "100.00%",
+      "memoryBeats": "8.31%"
+    }
+  ]
+}

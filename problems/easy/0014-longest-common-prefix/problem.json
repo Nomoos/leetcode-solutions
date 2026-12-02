@@ -1,0 +1,23 @@
+{
+  "id": 14,
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "String",
+    "Trie"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-30T20:51:33Z",
+      "runtime": "98 ms",
+      "memory": "39.4 MB",
+      "runtimeBeats": "5.79%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

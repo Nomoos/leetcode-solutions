@@ -1,0 +1,22 @@
+{
+  "id": 283,
+  "slug": "move-zeroes",
+  "title": "Move Zeroes",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Two Pointers"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-05-29T13:55:18Z",
+      "runtime": "1 ms",
+      "memory": "58.7 MB",
+      "runtimeBeats": "98.01%",
+      "memoryBeats": "5.34%"
+    }
+  ]
+}

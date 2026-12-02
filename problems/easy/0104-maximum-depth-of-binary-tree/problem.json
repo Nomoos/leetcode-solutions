@@ -1,0 +1,24 @@
+{
+  "id": 104,
+  "slug": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-03-02T18:55:18Z",
+      "runtime": "84 ms",
+      "memory": "39.4 MB",
+      "runtimeBeats": "1.63%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

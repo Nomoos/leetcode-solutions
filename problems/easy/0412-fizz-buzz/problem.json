@@ -1,0 +1,23 @@
+{
+  "id": 412,
+  "slug": "fizz-buzz",
+  "title": "Fizz Buzz",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T10:16:39Z",
+      "runtime": "247 ms",
+      "memory": "47.3 MB",
+      "runtimeBeats": "7.59%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

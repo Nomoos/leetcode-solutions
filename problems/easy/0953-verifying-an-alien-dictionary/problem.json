@@ -1,0 +1,23 @@
+{
+  "id": 953,
+  "slug": "verifying-an-alien-dictionary",
+  "title": "Verifying an Alien Dictionary",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-02-02T19:00:28Z",
+      "runtime": "118 ms",
+      "memory": "42.2 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 1603,
+  "slug": "design-parking-system",
+  "title": "Design Parking System",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Design",
+    "Simulation",
+    "Counting"
+  ],
+  "accepted": [
+    {
+      "language": "python3",
+      "file": "python/accepted.py",
+      "submittedAt": "2023-07-03T16:08:36Z",
+      "runtime": "137 ms",
+      "memory": "16.7 MB",
+      "runtimeBeats": "5.01%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

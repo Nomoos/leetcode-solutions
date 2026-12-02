@@ -1,0 +1,22 @@
+{
+  "id": 1672,
+  "slug": "richest-customer-wealth",
+  "title": "Richest Customer Wealth",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Matrix"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2025-02-19T16:51:59Z",
+      "runtime": "5 ms",
+      "memory": "42.9 MB",
+      "runtimeBeats": "12.32%",
+      "memoryBeats": "5.63%"
+    }
+  ]
+}

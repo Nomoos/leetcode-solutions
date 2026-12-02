@@ -1,0 +1,23 @@
+{
+  "id": 13,
+  "slug": "roman-to-integer",
+  "title": "Roman to Integer",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Hash Table",
+    "Math",
+    "String"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-12T09:58:03Z",
+      "runtime": "118 ms",
+      "memory": "36.8 MB",
+      "runtimeBeats": "5.34%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

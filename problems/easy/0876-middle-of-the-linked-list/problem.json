@@ -1,0 +1,22 @@
+{
+  "id": 876,
+  "slug": "middle-of-the-linked-list",
+  "title": "Middle of the Linked List",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T10:43:41Z",
+      "runtime": "86 ms",
+      "memory": "37.8 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

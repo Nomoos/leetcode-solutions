@@ -1,0 +1,23 @@
+{
+  "id": 70,
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2023-03-02T19:43:00Z",
+      "runtime": "18 ms",
+      "memory": "26.6 MB",
+      "runtimeBeats": "1.62%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

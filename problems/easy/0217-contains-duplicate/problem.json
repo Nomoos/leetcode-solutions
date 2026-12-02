@@ -1,0 +1,33 @@
+{
+  "id": 217,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+  ],
+  "accepted": [
+    {
+      "language": "python3",
+      "file": "python/accepted.py",
+      "submittedAt": "2026-12-02T13:23:00Z",
+      "runtime": "18 ms",
+      "memory": "33.28 MB",
+      "runtimeBeats": "44.77%",
+      "memoryBeats": "20.83%"
+    }
+  ],
+  "approaches": [
+    {
+      "key": "hash-set",
+      "time": "O(n)",
+      "space": "O(n)",
+      "files": [
+        "python/accepted.py"
+      ]
+    }
+  ]
+}

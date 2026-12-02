@@ -1,0 +1,22 @@
+{
+  "id": 1991,
+  "slug": "find-the-middle-index-in-array",
+  "title": "Find the Middle Index in Array",
+  "difficulty": "Easy",
+  "paidOnly": false,
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "accepted": [
+    {
+      "language": "csharp",
+      "file": "csharp/accepted.cs",
+      "submittedAt": "2022-12-19T20:45:00Z",
+      "runtime": "119 ms",
+      "memory": "37.8 MB",
+      "runtimeBeats": "0.00%",
+      "memoryBeats": "100.00%"
+    }
+  ]
+}

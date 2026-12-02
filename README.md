@@ -5,11 +5,15 @@ My accepted LeetCode solutions, mostly in C#, organised into courses by language
 - **[Courses](courses/README.md):** [Algorithms and Data Structures in C#](courses/csharp/README.md) and
   [Problem Solving in Python](courses/python/README.md). Each unit lists its problems in learning order,
   with my solution and problems to practise next.
-- **[Problems](problems/):** one folder per problem, with my solution in every language I solved it in.
-  Problem statements stay on LeetCode; each folder links to the original.
-- **[Sync](#sync):** new submissions come from LeetCode through a local .NET 10 script.
+- **[Problems](problems/):** one folder per problem, sorted by difficulty, with my accepted solution in
+  every language I solved it in and tests next to it. Problem statements stay on LeetCode; each folder
+  links to the original.
+- **Explanations:** the explanation and detailed analysis of each problem are part of my courses at
+  [akademie.hittl.cz](https://akademie.hittl.cz/), for course participants (sign-in required).
+- **[Sync](#sync):** new submissions come from LeetCode through a local .NET 10 tool, which also runs
+  the tests.
 
-<!-- generated:start · edit data/problems.json or courses/courses.json, then run: dotnet run tools/LeetCodeSync.cs -- build -->
+<!-- generated:start · edit problem.json or courses/courses.json, then run: dotnet run --project tools/LeetCodeSync -- build -->
 ## Courses
 
 | Course | Language | Units | Problems solved |
@@ -19,43 +23,63 @@ My accepted LeetCode solutions, mostly in C#, organised into courses by language
 
 ## Problems
 
-33 problems (29 easy, 3 medium, 1 hard); solutions: 30 in C#, 6 in Python, 1 in C.
+Solved problems by difficulty and language:
 
-| # | Problem | Difficulty | Topics | Solutions | Course unit |
+| | C# | Python | C | Problems |
+|---|---:|---:|---:|---:|
+| Easy | 26 | 7 | 1 | 30 |
+| Medium | 3 | 0 | 0 | 3 |
+| Hard | 1 | 0 | 0 | 1 |
+| Total | 30 | 7 | 1 | 34 |
+
+### Easy
+
+| # | Problem | Topics | Solutions | Explanation | Course unit |
 |---:|---|---|---|---|---|
-| 1 | [Two Sum](problems/0001-two-sum/) | Easy | Array, Hash Table | [C#](problems/0001-two-sum/solution.cs) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
-| 2 | [Add Two Numbers](problems/0002-add-two-numbers/) | Medium | Linked List, Math, Recursion | [C#](problems/0002-add-two-numbers/solution.cs) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
-| 9 | [Palindrome Number](problems/0009-palindrome-number/) | Easy | Math | [C#](problems/0009-palindrome-number/solution.cs) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
-| 13 | [Roman to Integer](problems/0013-roman-to-integer/) | Easy | Hash Table, Math, String | [C#](problems/0013-roman-to-integer/solution.cs) | [C# 3](courses/csharp/README.md#unit-3-strings) |
-| 14 | [Longest Common Prefix](problems/0014-longest-common-prefix/) | Easy | Array, String, Trie | [C#](problems/0014-longest-common-prefix/solution.cs) | [C# 3](courses/csharp/README.md#unit-3-strings) |
-| 21 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | Linked List, Recursion | [C#](problems/0021-merge-two-sorted-lists/solution.cs) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
-| 70 | [Climbing Stairs](problems/0070-climbing-stairs/) | Easy | Math, Dynamic Programming, Memoization | [C#](problems/0070-climbing-stairs/solution.cs) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
-| 104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [C#](problems/0104-maximum-depth-of-binary-tree/solution.cs) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
-| 283 | [Move Zeroes](problems/0283-move-zeroes/) | Easy | Array, Two Pointers | [C#](problems/0283-move-zeroes/solution.cs) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
-| 309 | [Best Time to Buy and Sell Stock with Cooldown](problems/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Array, Dynamic Programming | [C#](problems/0309-best-time-to-buy-and-sell-stock-with-cooldown/solution.cs) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
-| 383 | [Ransom Note](problems/0383-ransom-note/) | Easy | Hash Table, String, Counting | [C#](problems/0383-ransom-note/solution.cs) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
-| 412 | [Fizz Buzz](problems/0412-fizz-buzz/) | Easy | Math, String, Simulation | [C#](problems/0412-fizz-buzz/solution.cs) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
-| 424 | [Longest Repeating Character Replacement](problems/0424-longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | [C#](problems/0424-longest-repeating-character-replacement/solution.cs) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
-| 724 | [Find Pivot Index](problems/0724-find-pivot-index/) | Easy | Array, Prefix Sum | [C#](problems/0724-find-pivot-index/solution.cs) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
-| 746 | [Min Cost Climbing Stairs](problems/0746-min-cost-climbing-stairs/) | Easy | Array, Dynamic Programming | [C#](problems/0746-min-cost-climbing-stairs/solution.cs) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
-| 834 | [Sum of Distances in Tree](problems/0834-sum-of-distances-in-tree/) | Hard | Dynamic Programming, Tree, Depth-First Search, Graph Theory, DP on Trees | [C#](problems/0834-sum-of-distances-in-tree/solution.cs) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
-| 876 | [Middle of the Linked List](problems/0876-middle-of-the-linked-list/) | Easy | Linked List, Two Pointers | [C#](problems/0876-middle-of-the-linked-list/solution.cs) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
-| 953 | [Verifying an Alien Dictionary](problems/0953-verifying-an-alien-dictionary/) | Easy | Array, Hash Table, String | [C#](problems/0953-verifying-an-alien-dictionary/solution.cs) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
-| 1108 | [Defanging an IP Address](problems/1108-defanging-an-ip-address/) | Easy | String | [Python](problems/1108-defanging-an-ip-address/solution.py) | [Python 3](courses/python/README.md#unit-3-strings) |
-| 1342 | [Number of Steps to Reduce a Number to Zero](problems/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C#](problems/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cs) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
-| 1480 | [Running Sum of 1d Array](problems/1480-running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [C#](problems/1480-running-sum-of-1d-array/solution.cs) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
-| 1603 | [Design Parking System](problems/1603-design-parking-system/) | Easy | Design, Simulation, Counting | [Python](problems/1603-design-parking-system/solution.py) | [Python 5](courses/python/README.md#unit-5-classes) |
-| 1672 | [Richest Customer Wealth](problems/1672-richest-customer-wealth/) | Easy | Array, Matrix | [C#](problems/1672-richest-customer-wealth/solution.cs) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
-| 1768 | [Merge Strings Alternately](problems/1768-merge-strings-alternately/) | Easy | Two Pointers, String | [C#](problems/1768-merge-strings-alternately/solution.cs) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
-| 1920 | [Build Array from Permutation](problems/1920-build-array-from-permutation/) | Easy | Array, Simulation | [C#](problems/1920-build-array-from-permutation/solution.cs) · [Python](problems/1920-build-array-from-permutation/solution.py) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) · [Python 2](courses/python/README.md#unit-2-lists) |
-| 1929 | [Concatenation of Array](problems/1929-concatenation-of-array/) | Easy | Array, Simulation | [C#](problems/1929-concatenation-of-array/solution.cs) · [Python](problems/1929-concatenation-of-array/solution.py) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) · [Python 2](courses/python/README.md#unit-2-lists) |
-| 1971 | [Find if Path Exists in Graph](problems/1971-find-if-path-exists-in-graph/) | Easy | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory | [C#](problems/1971-find-if-path-exists-in-graph/solution.cs) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
-| 1991 | [Find the Middle Index in Array](problems/1991-find-the-middle-index-in-array/) | Easy | Array, Prefix Sum | [C#](problems/1991-find-the-middle-index-in-array/solution.cs) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
-| 2011 | [Final Value of Variable After Performing Operations](problems/2011-final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C#](problems/2011-final-value-of-variable-after-performing-operations/solution.cs) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
-| 2235 | [Add Two Integers](problems/2235-add-two-integers/) | Easy | Math | [C#](problems/2235-add-two-integers/solution.cs) · [Python](problems/2235-add-two-integers/solution.py) · [C](problems/2235-add-two-integers/solution.c) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) · [Python 1](courses/python/README.md#unit-1-math-and-simulation) |
-| 2259 | [Remove Digit From Number to Maximize Result](problems/2259-remove-digit-from-number-to-maximize-result/) | Easy | String, Greedy, Enumeration | [C#](problems/2259-remove-digit-from-number-to-maximize-result/solution.cs) | [C# 3](courses/csharp/README.md#unit-3-strings) |
-| 2469 | [Convert the Temperature](problems/2469-convert-the-temperature/) | Easy | Math | [Python](problems/2469-convert-the-temperature/solution.py) | [Python 1](courses/python/README.md#unit-1-math-and-simulation) |
-| 3110 | [Score of a String](problems/3110-score-of-a-string/) | Easy | String | [C#](problems/3110-score-of-a-string/solution.cs) | [C# 3](courses/csharp/README.md#unit-3-strings) |
+| 1 | [Two Sum](problems/easy/0001-two-sum/) | Array, Hash Table | [C#](problems/easy/0001-two-sum/csharp/) | [C#](https://akademie.hittl.cz/csharp/0001-two-sum/) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
+| 9 | [Palindrome Number](problems/easy/0009-palindrome-number/) | Math | [C#](problems/easy/0009-palindrome-number/csharp/) | [C#](https://akademie.hittl.cz/csharp/0009-palindrome-number/) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
+| 13 | [Roman to Integer](problems/easy/0013-roman-to-integer/) | Hash Table, Math, String | [C#](problems/easy/0013-roman-to-integer/csharp/) | [C#](https://akademie.hittl.cz/csharp/0013-roman-to-integer/) | [C# 3](courses/csharp/README.md#unit-3-strings) |
+| 14 | [Longest Common Prefix](problems/easy/0014-longest-common-prefix/) | Array, String, Trie | [C#](problems/easy/0014-longest-common-prefix/csharp/) | [C#](https://akademie.hittl.cz/csharp/0014-longest-common-prefix/) | [C# 3](courses/csharp/README.md#unit-3-strings) |
+| 21 | [Merge Two Sorted Lists](problems/easy/0021-merge-two-sorted-lists/) | Linked List, Recursion | [C#](problems/easy/0021-merge-two-sorted-lists/csharp/) | [C#](https://akademie.hittl.cz/csharp/0021-merge-two-sorted-lists/) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
+| 70 | [Climbing Stairs](problems/easy/0070-climbing-stairs/) | Math, Dynamic Programming, Memoization | [C#](problems/easy/0070-climbing-stairs/csharp/) | [C#](https://akademie.hittl.cz/csharp/0070-climbing-stairs/) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
+| 104 | [Maximum Depth of Binary Tree](problems/easy/0104-maximum-depth-of-binary-tree/) | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [C#](problems/easy/0104-maximum-depth-of-binary-tree/csharp/) | [C#](https://akademie.hittl.cz/csharp/0104-maximum-depth-of-binary-tree/) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
+| 217 | [Contains Duplicate](problems/easy/0217-contains-duplicate/) | Array, Hash Table, Sorting | [Python](problems/easy/0217-contains-duplicate/python/) | — | — |
+| 283 | [Move Zeroes](problems/easy/0283-move-zeroes/) | Array, Two Pointers | [C#](problems/easy/0283-move-zeroes/csharp/) | [C#](https://akademie.hittl.cz/csharp/0283-move-zeroes/) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
+| 383 | [Ransom Note](problems/easy/0383-ransom-note/) | Hash Table, String, Counting | [C#](problems/easy/0383-ransom-note/csharp/) | [C#](https://akademie.hittl.cz/csharp/0383-ransom-note/) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
+| 412 | [Fizz Buzz](problems/easy/0412-fizz-buzz/) | Math, String, Simulation | [C#](problems/easy/0412-fizz-buzz/csharp/) | [C#](https://akademie.hittl.cz/csharp/0412-fizz-buzz/) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
+| 724 | [Find Pivot Index](problems/easy/0724-find-pivot-index/) | Array, Prefix Sum | [C#](problems/easy/0724-find-pivot-index/csharp/) | [C#](https://akademie.hittl.cz/csharp/0724-find-pivot-index/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
+| 746 | [Min Cost Climbing Stairs](problems/easy/0746-min-cost-climbing-stairs/) | Array, Dynamic Programming | [C#](problems/easy/0746-min-cost-climbing-stairs/csharp/) | [C#](https://akademie.hittl.cz/csharp/0746-min-cost-climbing-stairs/) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
+| 876 | [Middle of the Linked List](problems/easy/0876-middle-of-the-linked-list/) | Linked List, Two Pointers | [C#](problems/easy/0876-middle-of-the-linked-list/csharp/) | [C#](https://akademie.hittl.cz/csharp/0876-middle-of-the-linked-list/) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
+| 953 | [Verifying an Alien Dictionary](problems/easy/0953-verifying-an-alien-dictionary/) | Array, Hash Table, String | [C#](problems/easy/0953-verifying-an-alien-dictionary/csharp/) | [C#](https://akademie.hittl.cz/csharp/0953-verifying-an-alien-dictionary/) | [C# 4](courses/csharp/README.md#unit-4-hash-tables-and-counting) |
+| 1108 | [Defanging an IP Address](problems/easy/1108-defanging-an-ip-address/) | String | [Python](problems/easy/1108-defanging-an-ip-address/python/) | [Python](https://akademie.hittl.cz/python/1108-defanging-an-ip-address/) | [Python 3](courses/python/README.md#unit-3-strings) |
+| 1342 | [Number of Steps to Reduce a Number to Zero](problems/easy/1342-number-of-steps-to-reduce-a-number-to-zero/) | Math, Bit Manipulation | [C#](problems/easy/1342-number-of-steps-to-reduce-a-number-to-zero/csharp/) | [C#](https://akademie.hittl.cz/csharp/1342-number-of-steps-to-reduce-a-number-to-zero/) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
+| 1480 | [Running Sum of 1d Array](problems/easy/1480-running-sum-of-1d-array/) | Array, Prefix Sum | [C#](problems/easy/1480-running-sum-of-1d-array/csharp/) | [C#](https://akademie.hittl.cz/csharp/1480-running-sum-of-1d-array/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
+| 1603 | [Design Parking System](problems/easy/1603-design-parking-system/) | Design, Simulation, Counting | [Python](problems/easy/1603-design-parking-system/python/) | [Python](https://akademie.hittl.cz/python/1603-design-parking-system/) | [Python 5](courses/python/README.md#unit-5-classes) |
+| 1672 | [Richest Customer Wealth](problems/easy/1672-richest-customer-wealth/) | Array, Matrix | [C#](problems/easy/1672-richest-customer-wealth/csharp/) | [C#](https://akademie.hittl.cz/csharp/1672-richest-customer-wealth/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
+| 1768 | [Merge Strings Alternately](problems/easy/1768-merge-strings-alternately/) | Two Pointers, String | [C#](problems/easy/1768-merge-strings-alternately/csharp/) | [C#](https://akademie.hittl.cz/csharp/1768-merge-strings-alternately/) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
+| 1920 | [Build Array from Permutation](problems/easy/1920-build-array-from-permutation/) | Array, Simulation | [C#](problems/easy/1920-build-array-from-permutation/csharp/) · [Python](problems/easy/1920-build-array-from-permutation/python/) | [C#](https://akademie.hittl.cz/csharp/1920-build-array-from-permutation/) · [Python](https://akademie.hittl.cz/python/1920-build-array-from-permutation/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) · [Python 2](courses/python/README.md#unit-2-lists) |
+| 1929 | [Concatenation of Array](problems/easy/1929-concatenation-of-array/) | Array, Simulation | [C#](problems/easy/1929-concatenation-of-array/csharp/) · [Python](problems/easy/1929-concatenation-of-array/python/) | [C#](https://akademie.hittl.cz/csharp/1929-concatenation-of-array/) · [Python](https://akademie.hittl.cz/python/1929-concatenation-of-array/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) · [Python 2](courses/python/README.md#unit-2-lists) |
+| 1971 | [Find if Path Exists in Graph](problems/easy/1971-find-if-path-exists-in-graph/) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory | [C#](problems/easy/1971-find-if-path-exists-in-graph/csharp/) | [C#](https://akademie.hittl.cz/csharp/1971-find-if-path-exists-in-graph/) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
+| 1991 | [Find the Middle Index in Array](problems/easy/1991-find-the-middle-index-in-array/) | Array, Prefix Sum | [C#](problems/easy/1991-find-the-middle-index-in-array/csharp/) | [C#](https://akademie.hittl.cz/csharp/1991-find-the-middle-index-in-array/) | [C# 2](courses/csharp/README.md#unit-2-arrays-and-prefix-sums) |
+| 2011 | [Final Value of Variable After Performing Operations](problems/easy/2011-final-value-of-variable-after-performing-operations/) | Array, String, Simulation | [C#](problems/easy/2011-final-value-of-variable-after-performing-operations/csharp/) | [C#](https://akademie.hittl.cz/csharp/2011-final-value-of-variable-after-performing-operations/) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) |
+| 2235 | [Add Two Integers](problems/easy/2235-add-two-integers/) | Math | [C#](problems/easy/2235-add-two-integers/csharp/) · [Python](problems/easy/2235-add-two-integers/python/) · [C](problems/easy/2235-add-two-integers/c/) | [C#](https://akademie.hittl.cz/csharp/2235-add-two-integers/) · [Python](https://akademie.hittl.cz/python/2235-add-two-integers/) | [C# 1](courses/csharp/README.md#unit-1-math-and-simulation) · [Python 1](courses/python/README.md#unit-1-math-and-simulation) |
+| 2259 | [Remove Digit From Number to Maximize Result](problems/easy/2259-remove-digit-from-number-to-maximize-result/) | String, Greedy, Enumeration | [C#](problems/easy/2259-remove-digit-from-number-to-maximize-result/csharp/) | [C#](https://akademie.hittl.cz/csharp/2259-remove-digit-from-number-to-maximize-result/) | [C# 3](courses/csharp/README.md#unit-3-strings) |
+| 2469 | [Convert the Temperature](problems/easy/2469-convert-the-temperature/) | Math | [Python](problems/easy/2469-convert-the-temperature/python/) | [Python](https://akademie.hittl.cz/python/2469-convert-the-temperature/) | [Python 1](courses/python/README.md#unit-1-math-and-simulation) |
+| 3110 | [Score of a String](problems/easy/3110-score-of-a-string/) | String | [C#](problems/easy/3110-score-of-a-string/csharp/) | [C#](https://akademie.hittl.cz/csharp/3110-score-of-a-string/) | [C# 3](courses/csharp/README.md#unit-3-strings) |
+
+### Medium
+
+| # | Problem | Topics | Solutions | Explanation | Course unit |
+|---:|---|---|---|---|---|
+| 2 | [Add Two Numbers](problems/medium/0002-add-two-numbers/) | Linked List, Math, Recursion | [C#](problems/medium/0002-add-two-numbers/csharp/) | [C#](https://akademie.hittl.cz/csharp/0002-add-two-numbers/) | [C# 7](courses/csharp/README.md#unit-7-linked-lists) |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](problems/medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Array, Dynamic Programming | [C#](problems/medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/csharp/) | [C#](https://akademie.hittl.cz/csharp/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | [C# 12](courses/csharp/README.md#unit-12-dynamic-programming) |
+| 424 | [Longest Repeating Character Replacement](problems/medium/0424-longest-repeating-character-replacement/) | Hash Table, String, Sliding Window | [C#](problems/medium/0424-longest-repeating-character-replacement/csharp/) | [C#](https://akademie.hittl.cz/csharp/0424-longest-repeating-character-replacement/) | [C# 5](courses/csharp/README.md#unit-5-two-pointers-and-sliding-window) |
+
+### Hard
+
+| # | Problem | Topics | Solutions | Explanation | Course unit |
+|---:|---|---|---|---|---|
+| 834 | [Sum of Distances in Tree](problems/hard/0834-sum-of-distances-in-tree/) | Dynamic Programming, Tree, Depth-First Search, Graph Theory, DP on Trees | [C#](problems/hard/0834-sum-of-distances-in-tree/csharp/) | [C#](https://akademie.hittl.cz/csharp/0834-sum-of-distances-in-tree/) | [C# 10](courses/csharp/README.md#unit-10-trees-and-graphs) |
 <!-- generated:end -->
 
 ## Sync
@@ -65,17 +89,19 @@ You need the .NET 10 SDK and git.
 1. Copy `.env.example` to `.env` and fill in `LEETCODE_SESSION`: log in to leetcode.com, open the
    developer tools (F12) → Application → Cookies → `https://leetcode.com` and copy the value.
    The cookie gives full access to your LeetCode account. `.env` is gitignored; never commit it.
-2. Preview: `dotnet run tools/LeetCodeSync.cs -- sync --dry-run`
-3. Sync: `dotnet run tools/LeetCodeSync.cs -- sync`. Each new accepted solution becomes one commit,
+2. Preview: `dotnet run --project tools/LeetCodeSync -- sync --dry-run`
+3. Sync: `dotnet run --project tools/LeetCodeSync -- sync`. Each new accepted solution becomes one commit,
    dated when LeetCode accepted it. Only the newest accepted solution per problem and language is kept.
 4. Check the commits with `git log` and publish them with `git push`.
 
-The script fetches only submissions newer than the newest date in
-[data/problems.json](data/problems.json). The session cookie expires after a while; when the script
+The tool fetches only submissions newer than the newest date in the `problem.json` files. The session cookie expires after a while; when the script
 says LeetCode did not accept it, copy a fresh one.
 
-`dotnet run tools/LeetCodeSync.cs -- build` regenerates the README files without contacting
+`dotnet run --project tools/LeetCodeSync -- build` regenerates the README files without contacting
 LeetCode, for example after editing [courses/courses.json](courses/courses.json).
+
+`dotnet run --project tools/LeetCodeSync -- verify [id]` runs every solution against the tests next to
+it (`csharp/tests.cs`, `python/tests.py`).
 
 ## License
 

@@ -1,13 +1,15 @@
 {
+  "academy": "https://akademie.hittl.cz/",
   "courses": [
     {
       "id": "csharp",
-      "title": "Algorithms and Data Structures in C#",
+      "title": { "en": "Algorithms and Data Structures in C#", "cs": "Algoritmy a datové struktury v C#" },
       "language": "csharp",
       "units": [
         {
-          "title": "Math and simulation",
-          "summary": "Loops, conditions and integer arithmetic. Read the statement carefully and handle the edge cases.",
+          "key": "math",
+          "title": { "en": "Math and simulation", "cs": "Matematika a simulace" },
+          "summary": { "en": "Loops, conditions and integer arithmetic.", "cs": "Cykly, podmínky a celočíselná aritmetika." },
           "problems": [2235, 412, 1342, 9, 2011],
           "next": [
             { "id": 136, "slug": "single-number", "title": "Single Number" },
@@ -16,8 +18,9 @@
           ]
         },
         {
-          "title": "Arrays and prefix sums",
-          "summary": "Index arithmetic, building new arrays, and prefix sums for questions about ranges.",
+          "key": "arrays",
+          "title": { "en": "Arrays and prefix sums", "cs": "Pole a prefixové součty" },
+          "summary": { "en": "Index arithmetic, building new arrays, and prefix sums for questions about ranges.", "cs": "Počítání s indexy, skládání nových polí a prefixové součty pro dotazy na úseky." },
           "problems": [1929, 1920, 1672, 1480, 724, 1991],
           "next": [
             { "id": 303, "slug": "range-sum-query-immutable", "title": "Range Sum Query - Immutable" },
@@ -26,8 +29,9 @@
           ]
         },
         {
-          "title": "Strings",
-          "summary": "Characters as numbers, StringBuilder, and comparing strings character by character.",
+          "key": "strings",
+          "title": { "en": "Strings", "cs": "Řetězce" },
+          "summary": { "en": "Characters as numbers, StringBuilder, and comparing strings character by character.", "cs": "Znaky jako čísla, StringBuilder a porovnávání řetězců znak po znaku." },
           "problems": [3110, 14, 2259, 13],
           "next": [
             { "id": 344, "slug": "reverse-string", "title": "Reverse String" },
@@ -36,8 +40,9 @@
           ]
         },
         {
-          "title": "Hash tables and counting",
-          "summary": "Dictionary and HashSet: trade memory for time, count occurrences, map one order onto another.",
+          "key": "hash-tables",
+          "title": { "en": "Hash tables and counting", "cs": "Hašovací tabulky a počítání" },
+          "summary": { "en": "Dictionary and HashSet: fast lookups and counting occurrences.", "cs": "Dictionary a HashSet: rychlé vyhledávání a počítání výskytů." },
           "problems": [1, 383, 953],
           "next": [
             { "id": 217, "slug": "contains-duplicate", "title": "Contains Duplicate" },
@@ -46,8 +51,9 @@
           ]
         },
         {
-          "title": "Two pointers and sliding window",
-          "summary": "Two indices moving through one or two sequences, and a window that grows and shrinks.",
+          "key": "two-pointers",
+          "title": { "en": "Two pointers and sliding window", "cs": "Dva ukazatele a posuvné okno" },
+          "summary": { "en": "Two indices moving through one or two sequences, and a window that grows and shrinks.", "cs": "Dva indexy, které procházejí jednu nebo dvě posloupnosti, a okno, které se zvětšuje a zmenšuje." },
           "problems": [283, 1768, 424],
           "next": [
             { "id": 167, "slug": "two-sum-ii-input-array-is-sorted", "title": "Two Sum II - Input Array Is Sorted" },
@@ -56,8 +62,9 @@
           ]
         },
         {
-          "title": "Stacks and queues",
-          "summary": "Last in, first out and first in, first out: matching pairs and remembering what came before.",
+          "key": "stacks-queues",
+          "title": { "en": "Stacks and queues", "cs": "Zásobníky a fronty" },
+          "summary": { "en": "Stack<T> and Queue<T>: matching brackets and processing items in order.", "cs": "Stack<T> a Queue<T>: párování závorek a zpracování prvků v pořadí." },
           "problems": [],
           "next": [
             { "id": 20, "slug": "valid-parentheses", "title": "Valid Parentheses" },
@@ -66,8 +73,9 @@
           ]
         },
         {
-          "title": "Linked lists",
-          "summary": "Following references, a dummy head node, and the fast and slow pointer technique.",
+          "key": "linked-lists",
+          "title": { "en": "Linked lists", "cs": "Spojové seznamy" },
+          "summary": { "en": "Following references, a dummy head node, and the fast and slow pointer technique.", "cs": "Práce s odkazy, pomocný první uzel a technika rychlého a pomalého ukazatele." },
           "problems": [876, 21, 2],
           "next": [
             { "id": 206, "slug": "reverse-linked-list", "title": "Reverse Linked List" },
@@ -76,8 +84,9 @@
           ]
         },
         {
-          "title": "Binary search",
-          "summary": "Halving a sorted search space, and searching for a boundary rather than a value.",
+          "key": "binary-search",
+          "title": { "en": "Binary search", "cs": "Binární vyhledávání" },
+          "summary": { "en": "Halving a sorted search space, and searching for a boundary rather than a value.", "cs": "Půlení seřazeného prostoru a hledání hranice místo konkrétní hodnoty." },
           "problems": [],
           "next": [
             { "id": 704, "slug": "binary-search", "title": "Binary Search" },
@@ -86,8 +95,9 @@
           ]
         },
         {
-          "title": "Sorting and heaps",
-          "summary": "Built-in sorting, merging sorted data, and PriorityQueue for the k largest or smallest items.",
+          "key": "sorting-heaps",
+          "title": { "en": "Sorting and heaps", "cs": "Řazení a haldy" },
+          "summary": { "en": "Built-in sorting, merging sorted data, and PriorityQueue for the k largest or smallest items.", "cs": "Vestavěné řazení, slévání seřazených dat a PriorityQueue pro k největších nebo nejmenších prvků." },
           "problems": [],
           "next": [
             { "id": 88, "slug": "merge-sorted-array", "title": "Merge Sorted Array" },
@@ -96,8 +106,9 @@
           ]
         },
         {
-          "title": "Trees and graphs",
-          "summary": "Recursion on trees, depth-first and breadth-first search, and re-rooting a tree.",
+          "key": "trees-graphs",
+          "title": { "en": "Trees and graphs", "cs": "Stromy a grafy" },
+          "summary": { "en": "Recursion on trees, depth-first and breadth-first search, and re-rooting a tree.", "cs": "Rekurze na stromech, prohledávání do hloubky a do šířky a překořenění stromu." },
           "problems": [104, 1971, 834],
           "next": [
             { "id": 226, "slug": "invert-binary-tree", "title": "Invert Binary Tree" },
@@ -106,8 +117,9 @@
           ]
         },
         {
-          "title": "Backtracking",
-          "summary": "Building every candidate step by step and undoing a choice that leads nowhere.",
+          "key": "backtracking",
+          "title": { "en": "Backtracking", "cs": "Backtracking" },
+          "summary": { "en": "Building every candidate step by step and undoing a choice that leads nowhere.", "cs": "Postupné skládání kandidátů a návrat z volby, která nikam nevede." },
           "problems": [],
           "next": [
             { "id": 78, "slug": "subsets", "title": "Subsets" },
@@ -116,8 +128,9 @@
           ]
         },
         {
-          "title": "Dynamic programming",
-          "summary": "Overlapping subproblems: from recursion with memoization to a table filled bottom up.",
+          "key": "dynamic-programming",
+          "title": { "en": "Dynamic programming", "cs": "Dynamické programování" },
+          "summary": { "en": "Overlapping subproblems: from recursion with memoization to a table filled bottom up.", "cs": "Překrývající se podproblémy: od rekurze s memoizací k tabulce plněné zdola nahoru." },
           "problems": [70, 746, 309],
           "next": [
             { "id": 121, "slug": "best-time-to-buy-and-sell-stock", "title": "Best Time to Buy and Sell Stock" },
@@ -129,12 +142,13 @@
     },
     {
       "id": "python",
-      "title": "Problem Solving in Python",
-      "language": "python3",
+      "title": { "en": "Problem Solving in Python", "cs": "Řešení úloh v Pythonu" },
+      "language": "python",
       "units": [
         {
-          "title": "Math and simulation",
-          "summary": "Integer arithmetic, conditions and loops on small, exact tasks.",
+          "key": "math",
+          "title": { "en": "Math and simulation", "cs": "Matematika a simulace" },
+          "summary": { "en": "Integer arithmetic, conditions and loops on small, exact tasks.", "cs": "Celočíselná aritmetika, podmínky a cykly na malých, přesně zadaných úlohách." },
           "problems": [2235, 2469],
           "next": [
             { "id": 412, "slug": "fizz-buzz", "title": "Fizz Buzz" },
@@ -143,8 +157,9 @@
           ]
         },
         {
-          "title": "Lists",
-          "summary": "Indexing, building new lists, and list comprehensions.",
+          "key": "lists",
+          "title": { "en": "Lists", "cs": "Seznamy" },
+          "summary": { "en": "Indexing, building new lists, and list comprehensions.", "cs": "Indexování, vytváření nových seznamů a list comprehension." },
           "problems": [1929, 1920],
           "next": [
             { "id": 1480, "slug": "running-sum-of-1d-array", "title": "Running Sum of 1d Array" },
@@ -153,8 +168,9 @@
           ]
         },
         {
-          "title": "Strings",
-          "summary": "String methods, slicing, and building a result with join.",
+          "key": "strings",
+          "title": { "en": "Strings", "cs": "Řetězce" },
+          "summary": { "en": "String methods, slicing, and building a result with join.", "cs": "Metody řetězců, slicing a skládání výsledku pomocí join." },
           "problems": [1108],
           "next": [
             { "id": 3110, "slug": "score-of-a-string", "title": "Score of a String" },
@@ -163,8 +179,9 @@
           ]
         },
         {
-          "title": "Dictionaries and sets",
-          "summary": "dict, set and collections.Counter for lookups and counting.",
+          "key": "dicts-sets",
+          "title": { "en": "Dictionaries and sets", "cs": "Slovníky a množiny" },
+          "summary": { "en": "dict, set and collections.Counter for lookups and counting.", "cs": "dict, set a collections.Counter pro vyhledávání a počítání." },
           "problems": [],
           "next": [
             { "id": 1, "slug": "two-sum", "title": "Two Sum" },
@@ -173,8 +190,9 @@
           ]
         },
         {
-          "title": "Classes",
-          "summary": "Designing a small class: state in attributes, behaviour in methods.",
+          "key": "classes",
+          "title": { "en": "Classes", "cs": "Třídy" },
+          "summary": { "en": "Designing a small class: state in attributes, behaviour in methods.", "cs": "Návrh malé třídy: stav v atributech, chování v metodách." },
           "problems": [1603],
           "next": [
             { "id": 705, "slug": "design-hashset", "title": "Design HashSet" },
