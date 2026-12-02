@@ -1,0 +1,188 @@
+{
+  "courses": [
+    {
+      "id": "csharp",
+      "title": "Algorithms and Data Structures in C#",
+      "language": "csharp",
+      "units": [
+        {
+          "title": "Math and simulation",
+          "summary": "Loops, conditions and integer arithmetic. Read the statement carefully and handle the edge cases.",
+          "problems": [2235, 412, 1342, 9, 2011],
+          "next": [
+            { "id": 136, "slug": "single-number", "title": "Single Number" },
+            { "id": 202, "slug": "happy-number", "title": "Happy Number" },
+            { "id": 258, "slug": "add-digits", "title": "Add Digits" }
+          ]
+        },
+        {
+          "title": "Arrays and prefix sums",
+          "summary": "Index arithmetic, building new arrays, and prefix sums for questions about ranges.",
+          "problems": [1929, 1920, 1672, 1480, 724, 1991],
+          "next": [
+            { "id": 303, "slug": "range-sum-query-immutable", "title": "Range Sum Query - Immutable" },
+            { "id": 238, "slug": "product-of-array-except-self", "title": "Product of Array Except Self" },
+            { "id": 560, "slug": "subarray-sum-equals-k", "title": "Subarray Sum Equals K" }
+          ]
+        },
+        {
+          "title": "Strings",
+          "summary": "Characters as numbers, StringBuilder, and comparing strings character by character.",
+          "problems": [3110, 14, 2259, 13],
+          "next": [
+            { "id": 344, "slug": "reverse-string", "title": "Reverse String" },
+            { "id": 58, "slug": "length-of-last-word", "title": "Length of Last Word" },
+            { "id": 125, "slug": "valid-palindrome", "title": "Valid Palindrome" }
+          ]
+        },
+        {
+          "title": "Hash tables and counting",
+          "summary": "Dictionary and HashSet: trade memory for time, count occurrences, map one order onto another.",
+          "problems": [1, 383, 953],
+          "next": [
+            { "id": 217, "slug": "contains-duplicate", "title": "Contains Duplicate" },
+            { "id": 242, "slug": "valid-anagram", "title": "Valid Anagram" },
+            { "id": 49, "slug": "group-anagrams", "title": "Group Anagrams" }
+          ]
+        },
+        {
+          "title": "Two pointers and sliding window",
+          "summary": "Two indices moving through one or two sequences, and a window that grows and shrinks.",
+          "problems": [283, 1768, 424],
+          "next": [
+            { "id": 167, "slug": "two-sum-ii-input-array-is-sorted", "title": "Two Sum II - Input Array Is Sorted" },
+            { "id": 3, "slug": "longest-substring-without-repeating-characters", "title": "Longest Substring Without Repeating Characters" },
+            { "id": 11, "slug": "container-with-most-water", "title": "Container With Most Water" }
+          ]
+        },
+        {
+          "title": "Stacks and queues",
+          "summary": "Last in, first out and first in, first out: matching pairs and remembering what came before.",
+          "problems": [],
+          "next": [
+            { "id": 20, "slug": "valid-parentheses", "title": "Valid Parentheses" },
+            { "id": 232, "slug": "implement-queue-using-stacks", "title": "Implement Queue using Stacks" },
+            { "id": 155, "slug": "min-stack", "title": "Min Stack" }
+          ]
+        },
+        {
+          "title": "Linked lists",
+          "summary": "Following references, a dummy head node, and the fast and slow pointer technique.",
+          "problems": [876, 21, 2],
+          "next": [
+            { "id": 206, "slug": "reverse-linked-list", "title": "Reverse Linked List" },
+            { "id": 141, "slug": "linked-list-cycle", "title": "Linked List Cycle" },
+            { "id": 19, "slug": "remove-nth-node-from-end-of-list", "title": "Remove Nth Node From End of List" }
+          ]
+        },
+        {
+          "title": "Binary search",
+          "summary": "Halving a sorted search space, and searching for a boundary rather than a value.",
+          "problems": [],
+          "next": [
+            { "id": 704, "slug": "binary-search", "title": "Binary Search" },
+            { "id": 35, "slug": "search-insert-position", "title": "Search Insert Position" },
+            { "id": 74, "slug": "search-a-2d-matrix", "title": "Search a 2D Matrix" }
+          ]
+        },
+        {
+          "title": "Sorting and heaps",
+          "summary": "Built-in sorting, merging sorted data, and PriorityQueue for the k largest or smallest items.",
+          "problems": [],
+          "next": [
+            { "id": 88, "slug": "merge-sorted-array", "title": "Merge Sorted Array" },
+            { "id": 1046, "slug": "last-stone-weight", "title": "Last Stone Weight" },
+            { "id": 215, "slug": "kth-largest-element-in-an-array", "title": "Kth Largest Element in an Array" }
+          ]
+        },
+        {
+          "title": "Trees and graphs",
+          "summary": "Recursion on trees, depth-first and breadth-first search, and re-rooting a tree.",
+          "problems": [104, 1971, 834],
+          "next": [
+            { "id": 226, "slug": "invert-binary-tree", "title": "Invert Binary Tree" },
+            { "id": 102, "slug": "binary-tree-level-order-traversal", "title": "Binary Tree Level Order Traversal" },
+            { "id": 200, "slug": "number-of-islands", "title": "Number of Islands" }
+          ]
+        },
+        {
+          "title": "Backtracking",
+          "summary": "Building every candidate step by step and undoing a choice that leads nowhere.",
+          "problems": [],
+          "next": [
+            { "id": 78, "slug": "subsets", "title": "Subsets" },
+            { "id": 46, "slug": "permutations", "title": "Permutations" },
+            { "id": 39, "slug": "combination-sum", "title": "Combination Sum" }
+          ]
+        },
+        {
+          "title": "Dynamic programming",
+          "summary": "Overlapping subproblems: from recursion with memoization to a table filled bottom up.",
+          "problems": [70, 746, 309],
+          "next": [
+            { "id": 121, "slug": "best-time-to-buy-and-sell-stock", "title": "Best Time to Buy and Sell Stock" },
+            { "id": 198, "slug": "house-robber", "title": "House Robber" },
+            { "id": 322, "slug": "coin-change", "title": "Coin Change" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "title": "Problem Solving in Python",
+      "language": "python3",
+      "units": [
+        {
+          "title": "Math and simulation",
+          "summary": "Integer arithmetic, conditions and loops on small, exact tasks.",
+          "problems": [2235, 2469],
+          "next": [
+            { "id": 412, "slug": "fizz-buzz", "title": "Fizz Buzz" },
+            { "id": 1342, "slug": "number-of-steps-to-reduce-a-number-to-zero", "title": "Number of Steps to Reduce a Number to Zero" },
+            { "id": 9, "slug": "palindrome-number", "title": "Palindrome Number" }
+          ]
+        },
+        {
+          "title": "Lists",
+          "summary": "Indexing, building new lists, and list comprehensions.",
+          "problems": [1929, 1920],
+          "next": [
+            { "id": 1480, "slug": "running-sum-of-1d-array", "title": "Running Sum of 1d Array" },
+            { "id": 1672, "slug": "richest-customer-wealth", "title": "Richest Customer Wealth" },
+            { "id": 724, "slug": "find-pivot-index", "title": "Find Pivot Index" }
+          ]
+        },
+        {
+          "title": "Strings",
+          "summary": "String methods, slicing, and building a result with join.",
+          "problems": [1108],
+          "next": [
+            { "id": 3110, "slug": "score-of-a-string", "title": "Score of a String" },
+            { "id": 14, "slug": "longest-common-prefix", "title": "Longest Common Prefix" },
+            { "id": 13, "slug": "roman-to-integer", "title": "Roman to Integer" }
+          ]
+        },
+        {
+          "title": "Dictionaries and sets",
+          "summary": "dict, set and collections.Counter for lookups and counting.",
+          "problems": [],
+          "next": [
+            { "id": 1, "slug": "two-sum", "title": "Two Sum" },
+            { "id": 383, "slug": "ransom-note", "title": "Ransom Note" },
+            { "id": 242, "slug": "valid-anagram", "title": "Valid Anagram" }
+          ]
+        },
+        {
+          "title": "Classes",
+          "summary": "Designing a small class: state in attributes, behaviour in methods.",
+          "problems": [1603],
+          "next": [
+            { "id": 705, "slug": "design-hashset", "title": "Design HashSet" },
+            { "id": 232, "slug": "implement-queue-using-stacks", "title": "Implement Queue using Stacks" },
+            { "id": 155, "slug": "min-stack", "title": "Min Stack" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "problems": [
+    {
+      "id": 1,
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-30T14:36:16Z",
+          "runtime": "198 ms",
+          "memory": "44.1 MB",
+          "runtimeBeats": "5.10%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "add-two-numbers",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "paidOnly": false,
+      "topics": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-02-19T20:47:11Z",
+          "runtime": "0 ms",
+          "memory": "53.6 MB",
+          "runtimeBeats": "100.00%",
+          "memoryBeats": "8.31%"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-01-21T16:10:20Z",
+          "runtime": "2 ms",
+          "memory": "33.9 MB",
+          "runtimeBeats": "76.03%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "roman-to-integer",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-12T09:58:03Z",
+          "runtime": "118 ms",
+          "memory": "36.8 MB",
+          "runtimeBeats": "5.34%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "longest-common-prefix",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-30T20:51:33Z",
+          "runtime": "98 ms",
+          "memory": "39.4 MB",
+          "runtimeBeats": "5.79%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Linked List",
+        "Recursion"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-01-02T22:27:07Z",
+          "runtime": "150 ms",
+          "memory": "38 MB",
+          "runtimeBeats": "2.32%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-03-02T19:43:00Z",
+          "runtime": "18 ms",
+          "memory": "26.6 MB",
+          "runtimeBeats": "1.62%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "slug": "maximum-depth-of-binary-tree",
+      "title": "Maximum Depth of Binary Tree",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-03-02T18:55:18Z",
+          "runtime": "84 ms",
+          "memory": "39.4 MB",
+          "runtimeBeats": "1.63%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "slug": "move-zeroes",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-05-29T13:55:18Z",
+          "runtime": "1 ms",
+          "memory": "58.7 MB",
+          "runtimeBeats": "98.01%",
+          "memoryBeats": "5.34%"
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "difficulty": "Medium",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-05-20T15:09:18Z",
+          "runtime": "0 ms",
+          "memory": "42.1 MB",
+          "runtimeBeats": "100.00%",
+          "memoryBeats": "27.19%"
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "slug": "ransom-note",
+      "title": "Ransom Note",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T11:09:12Z",
+          "runtime": "116 ms",
+          "memory": "43.5 MB",
+          "runtimeBeats": "5.14%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "slug": "fizz-buzz",
+      "title": "Fizz Buzz",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T10:16:39Z",
+          "runtime": "247 ms",
+          "memory": "47.3 MB",
+          "runtimeBeats": "7.59%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "slug": "longest-repeating-character-replacement",
+      "title": "Longest Repeating Character Replacement",
+      "difficulty": "Medium",
+      "paidOnly": false,
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-02-03T17:28:42Z",
+          "runtime": "13 ms",
+          "memory": "43.5 MB",
+          "runtimeBeats": "55.01%",
+          "memoryBeats": "58.13%"
+        }
+      ]
+    },
+    {
+      "id": 724,
+      "slug": "find-pivot-index",
+      "title": "Find Pivot Index",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T20:48:30Z",
+          "runtime": "124 ms",
+          "memory": "39.8 MB",
+          "runtimeBeats": "6.40%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 746,
+      "slug": "min-cost-climbing-stairs",
+      "title": "Min Cost Climbing Stairs",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-03-02T20:03:22Z",
+          "runtime": "96 ms",
+          "memory": "39.7 MB",
+          "runtimeBeats": "5.18%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 834,
+      "slug": "sum-of-distances-in-tree",
+      "title": "Sum of Distances in Tree",
+      "difficulty": "Hard",
+      "paidOnly": false,
+      "topics": [
+        "Dynamic Programming",
+        "Tree",
+        "Depth-First Search",
+        "Graph Theory",
+        "DP on Trees"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-22T14:29:27Z",
+          "runtime": "363 ms",
+          "memory": "60.5 MB",
+          "runtimeBeats": "7.69%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 876,
+      "slug": "middle-of-the-linked-list",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T10:43:41Z",
+          "runtime": "86 ms",
+          "memory": "37.8 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 953,
+      "slug": "verifying-an-alien-dictionary",
+      "title": "Verifying an Alien Dictionary",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-02-02T19:00:28Z",
+          "runtime": "118 ms",
+          "memory": "42.2 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1108,
+      "slug": "defanging-an-ip-address",
+      "title": "Defanging an IP Address",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "String"
+      ],
+      "solutions": [
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2023-07-17T16:17:13Z",
+          "runtime": "35 ms",
+          "memory": "16.2 MB",
+          "runtimeBeats": "98.70%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1342,
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T10:20:49Z",
+          "runtime": "22 ms",
+          "memory": "26.7 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1480,
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-02-19T16:19:06Z",
+          "runtime": "0 ms",
+          "memory": "47.2 MB",
+          "runtimeBeats": "100.00%",
+          "memoryBeats": "19.05%"
+        }
+      ]
+    },
+    {
+      "id": 1603,
+      "slug": "design-parking-system",
+      "title": "Design Parking System",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Design",
+        "Simulation",
+        "Counting"
+      ],
+      "solutions": [
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2023-07-03T16:08:36Z",
+          "runtime": "137 ms",
+          "memory": "16.7 MB",
+          "runtimeBeats": "5.01%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1672,
+      "slug": "richest-customer-wealth",
+      "title": "Richest Customer Wealth",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-02-19T16:51:59Z",
+          "runtime": "5 ms",
+          "memory": "42.9 MB",
+          "runtimeBeats": "12.32%",
+          "memoryBeats": "5.63%"
+        }
+      ]
+    },
+    {
+      "id": 1768,
+      "slug": "merge-strings-alternately",
+      "title": "Merge Strings Alternately",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-05-05T16:48:04Z",
+          "runtime": "60 ms",
+          "memory": "40.6 MB",
+          "runtimeBeats": "91.00%",
+          "memoryBeats": "17.09%"
+        }
+      ]
+    },
+    {
+      "id": 1920,
+      "slug": "build-array-from-permutation",
+      "title": "Build Array from Permutation",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-01-19T19:12:41Z",
+          "runtime": "155 ms",
+          "memory": "49.8 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        },
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2023-02-06T17:57:00Z",
+          "runtime": "125 ms",
+          "memory": "14 MB",
+          "runtimeBeats": "6.23%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1929,
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-01-19T19:11:02Z",
+          "runtime": "155 ms",
+          "memory": "48 MB",
+          "runtimeBeats": "2.38%",
+          "memoryBeats": "99.54%"
+        },
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2023-07-17T15:49:34Z",
+          "runtime": "88 ms",
+          "memory": "16.7 MB",
+          "runtimeBeats": "0.78%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1971,
+      "slug": "find-if-path-exists-in-graph",
+      "title": "Find if Path Exists in Graph",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T18:42:58Z",
+          "runtime": "1119 ms",
+          "memory": "87.4 MB",
+          "runtimeBeats": "5.45%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 1991,
+      "slug": "find-the-middle-index-in-array",
+      "title": "Find the Middle Index in Array",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T20:45:00Z",
+          "runtime": "119 ms",
+          "memory": "37.8 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 2011,
+      "slug": "final-value-of-variable-after-performing-operations",
+      "title": "Final Value of Variable After Performing Operations",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Array",
+        "String",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2023-02-02T20:01:57Z",
+          "runtime": "84 ms",
+          "memory": "39.9 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 2235,
+      "slug": "add-two-integers",
+      "title": "Add Two Integers",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math"
+      ],
+      "solutions": [
+        {
+          "language": "c",
+          "file": "solution.c",
+          "submittedAt": "2023-02-02T19:52:36Z",
+          "runtime": "0 ms",
+          "memory": "5.7 MB",
+          "runtimeBeats": "100.00%",
+          "memoryBeats": "100.00%"
+        },
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-14T22:36:38Z",
+          "runtime": "29 ms",
+          "memory": "26.7 MB",
+          "runtimeBeats": "0.47%",
+          "memoryBeats": "100.00%"
+        },
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2022-12-14T22:38:54Z",
+          "runtime": "38 ms",
+          "memory": "13.7 MB",
+          "runtimeBeats": "0.66%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 2259,
+      "slug": "remove-digit-from-number-to-maximize-result",
+      "title": "Remove Digit From Number to Maximize Result",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "String",
+        "Greedy",
+        "Enumeration"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2022-12-19T22:03:52Z",
+          "runtime": "148 ms",
+          "memory": "38.8 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 2469,
+      "slug": "convert-the-temperature",
+      "title": "Convert the Temperature",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "Math"
+      ],
+      "solutions": [
+        {
+          "language": "python3",
+          "file": "solution.py",
+          "submittedAt": "2023-07-17T16:21:51Z",
+          "runtime": "50 ms",
+          "memory": "16.2 MB",
+          "runtimeBeats": "0.00%",
+          "memoryBeats": "100.00%"
+        }
+      ]
+    },
+    {
+      "id": 3110,
+      "slug": "score-of-a-string",
+      "title": "Score of a String",
+      "difficulty": "Easy",
+      "paidOnly": false,
+      "topics": [
+        "String"
+      ],
+      "solutions": [
+        {
+          "language": "csharp",
+          "file": "solution.cs",
+          "submittedAt": "2025-01-27T17:12:18Z",
+          "runtime": "0 ms",
+          "memory": "40 MB",
+          "runtimeBeats": "100.00%",
+          "memoryBeats": "39.39%"
+        }
+      ]
+    }
+  ]
+}
