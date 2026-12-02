@@ -15,8 +15,4 @@
     <None Remove="site/**;verify/**" />
   </ItemGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Markdig" Version="1.6.0" />
-  </ItemGroup>
-
 </Project>
